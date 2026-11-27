@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>济南 · 趵突泉街 城市旅行写生本交流夜</title>
+<style>
+  /* ===== 1. 题目要求的 .page 样式（只改了背景色） ===== */
+  .page {
+    display: inline-block;
+    background-color: #E3F7F7;
+    box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+    text-align: left;
+    max-width: 720px;
+  }
+
+  /* ===== 页面整体：让 .page 居中显示 ===== */
+  body {
+    margin: 0;
+    padding: 40px 16px;
+    background: #f4f6f7;
+    text-align: center;
+    font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  }
+
+  /* ===== 3. 并集选择器：统一各级标题的字体 ===== */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Microsoft YaHei", "SimHei", sans-serif;
+    letter-spacing: 2px;
+    line-height: 1.5;
+  }
+
+  /* ===== ① 顶部标题区 ===== */
+  div.hero {
+    padding: 46px 40px 38px;
+    background: linear-gradient(135deg, #0b7285 0%, #15aabf 100%);
+    text-align: center;
+  }
+
+  div.hero h1 {
+    margin: 0;
+    font-size: 30px;
+    color: #ffffff;
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  }
+
+  div.hero p {
+    margin: 14px 0 0;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #d8f5f8;
+  }
+
+  /* ===== ② 活动介绍区 ===== */
+  div.intro {
+    padding: 30px 40px 10px;
+  }
+
+  div.intro h2 {
+    margin: 0 0 18px;
+    font-size: 22px;
+    color: #0b7285;
+    border-left: 8px solid #15aabf;
+    padding-left: 14px;
+  }
+
+  div.intro p {
+    margin: 0 0 14px;
+    font-size: 15px;
+    line-height: 2;
+    color: #2b3a42;
+    text-align: justify;
+    text-indent: 2em;
+  }
+
+  /* ===== 5④ ID 选择器：重要提示要突出 ===== */
+  p#intro {
+    margin: 18px 0 8px;
+    padding: 14px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #b53d00;
+    background: #fff4e6;
+    border-left: 6px solid #ff922b;
+    text-indent: 0;
+  }
+
+  /* ===== ③ 报名信息表格区 ===== */
+  div.sign {
+    padding: 16px 40px 8px;
+  }
+
+  div.sign h3 {
+    margin: 0 0 14px;
+    font-size: 18px;
+    color: #0b7285;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.72);
+  }
+
+  th, td {
+    border: 1px solid #b7d9dd;
+    padding: 10px 8px;
+    text-align: center;
+    line-height: 1.7;
+  }
+
+  th {
+    background: #0b7285;
+    color: #ffffff;
+    font-weight: normal;
+    letter-spacing: 1px;
+  }
+
+  td.name {
+    color: #0b7285;
+    font-weight: bold;
+  }
+
+  tr:nth-child(even) td {
+    background: rgba(21, 170, 191, 0.06);
+  }
+
+  /* ===== 5① 后代选择器：只有 div 里 table 中的链接才会变成这个样式 ===== */
+  div table a {
+    color: #0b7285;
+    text-decoration: none;
+    border-bottom: 1px dashed #0b7285;
+    padding-bottom: 1px;
+  }
+
+  /* ===== ④ 页面链接区 ===== */
+  div.links {
+    padding: 18px 40px 6px;
+    text-align: center;
+  }
+
+  div.links div {
+    padding: 18px 0;
+    border-top: 1px dashed #9ecfd6;
+  }
+
+  div.links a {
+    display: inline-block;
+    margin: 0 10px;
+    padding: 9px 20px;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 22px;
+    letter-spacing: 1px;
+  }
+
+  /* ===== 5⑤ 带类名的链接 ===== */
+  a.red {
+    color: #c92a2a;
+    background: #ffe8e8;
+    border: 1px solid #ffa8a8;
+  }
+
+  a.blue {
+    color: #1864ab;
+    background: #e7f1ff;
+    border: 1px solid #a5c8f5;
+  }
+
+  /* ===== 5② 链接伪类：四种状态 ===== */
+  a:link {
+    color: #1864ab;
+  }
+
+  a:visited {
+    color: #7048a8;
+  }
+
+  a:hover {
+    color: #e8590c;
+    text-decoration: underline;
+  }
+
+  a:active {
+    color: #c92a2a;
+  }
+
+  /* ===== ⑤ 底部公告区 ===== */
+  div.notice {
+    margin: 26px 40px 34px;
+    padding: 18px 22px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid #b7d9dd;
+    border-top: 5px solid #15aabf;
+    font-size: 13px;
+    line-height: 1.95;
+    color: #46595f;
+  }
+
+  div.notice p {
+    margin: 0 0 8px;
+    text-indent: 0;
+  }
+
+  /* ===== 5⑥ 伪元素 ===== */
+  p::first-letter {
+    font-weight: bold;
+    color: #0b7285;
+  }
+
+  /* 介绍区首段做一个大字首字，视觉效果更明显 */
+  div.intro p::first-letter {
+    font-size: 1.8em;
+  }
+
+  div::first-line {
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+
+<body>
+<div class=page>
+
+  <!-- ① 顶部标题区 -->
+  <div class="hero">
+    <h1>济南 · 趵突泉街 城市旅行写生本交流夜</h1>
+    <p>CITY SKETCHBOOK NIGHT · 2026 秋季交流会</p>
+  </div>
+
+  <!-- ② 活动介绍区 -->
+  <div class="intro">
+    <h2 id="intro">关于这场「写生本」交流夜</h2>
+
+    <p>每个人的书包里，大概都夹着一本没画完的写生本。这个秋天，我们把小桌子搬到趵突泉街的老槐树下，带上水彩、铅笔和一本随身的 sketchbook，用 travel 的方式重新认识这座我们自以为很熟悉的城市。</p>
+
+    <p>从清晨芙蓉街口的石板路，到傍晚大明湖边的柳影，一段短短两小时的 journey 里，藏着许多值得记录的光和颜色。交流夜上，大家会摊开各自的写生本，讲讲那些画歪了的屋檐、被风吹皱的水面，以及在街角遇见的一只猫。</p>
+
+    <p id="intro">重要提示：本次活动限 20 人，需凭写生本入场；请自备画具与坐垫，现场仅提供饮用水与简易画板，报名后如需请假请提前一天说明。</p>
+  </div>
+
+  <!-- ③ 活动报名信息表格区 -->
+  <div class="sign">
+    <h3>报名名单 · 本周六 18:30 出发</h3>
+    <table>
+      <tr>
+        <th>编号</th>
+        <th>姓名</th>
+        <th>写生偏好</th>
+        <th>报名状态</th>
+        <th>往期速写</th>
+      </tr>
+      <tr>
+        <td>01</td>
+        <td class="name">李知遥</td>
+        <td>街巷与老建筑</td>
+        <td>已确认</td>
+        <td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看记录</a></td>
+      </tr>
+      <tr>
+        <td>02</td>
+        <td class="name">王砚秋</td>
+        <td>泉水与石桥</td>
+        <td>已确认</td>
+        <td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看记录</a></td>
+      </tr>
+      <tr>
+        <td>03</td>
+        <td class="name">陈默</td>
+        <td>街头人物速写</td>
+        <td>待确认</td>
+        <td><a href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看记录</a></td>
+      </tr>
+      <tr>
+        <td>04</td>
+        <td class="name">赵一舟</td>
+        <td>旅行手账排版</td>
+        <td>候补名单</td>
+        <td>—</td>
+      </tr>
+    </table>
+  </div>
+
+  <!-- ④ 页面链接区 -->
+  <div class="links">
+    <div>
+      <a class="red" href="https://hongchenwusdnu.github.io/bookstore/job4.html">查看往期写生记录</a>
+      <a class="blue" href="job3.html">在线咨询旅途与速写细节</a>
+    </div>
+  </div>
+
+  <!-- ⑤ 底部公告区 -->
+  <div class="notice">
+    <p>【公告一】集合地点：趵突泉街南口的老槐树下，18:20 集合、18:30 准时出发，过时不候。<br>请提前十分钟到场，方便领画板与贴纸。</p>
+    <p>【公告二】写生路线：趵突泉街口 → 芙蓉街 → 曲水亭街 → 大明湖南岸。<br>全程步行约两小时，建议穿舒适的鞋，随身物品尽量精简。</p>
+    <p>【公告三】如遇雨天活动顺延至下周六，届时会在群里另行通知。<br>作品可在交流夜结束后统一拍照存档，优秀速写将做成明信片寄给你。</p>
+  </div>
+
+</div>
+</body>
+</html>
